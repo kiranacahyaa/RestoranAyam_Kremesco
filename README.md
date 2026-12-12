@@ -15,7 +15,7 @@ Tema: *Digital Food Ordering* | Studi kasus: *Restoran ayam* (absen 10)
 
 - GitHub repository: [github.com/kiranacahyaa/RestoranAyam_Kremesco](https://github.com/kiranacahyaa/RestoranAyam_Kremesco)
 - Website (GitHub Pages): [kiranacahyaa.github.io/RestoranAyam_Kremesco](https://kiranacahyaa.github.io/RestoranAyam_Kremesco/)
-- Video demo dan penjelasan kode: _(isi link video)_
+- Video demo dan penjelasan kode: https://youtu.be/_0wB704SFYU
 
 ## Teknologi
 
